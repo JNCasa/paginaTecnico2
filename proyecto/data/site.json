@@ -1,0 +1,55 @@
+{
+  "contact": {
+    "whatsapp": "+5493413833216",
+    "phone": "+5493413833216",
+    "email": "tecnofrio.rosario1@gmail.com",
+    "location": "Rosario, Santa Fe",
+    "hours": "Consultanos para coordinar una visita"
+  },
+  "services": [
+    {
+      "slug": "aire-acondicionado",
+      "title": "Aire acondicionado",
+      "description": "Reparación e instalación de aires acondicionados, con mantenimiento, diagnóstico y puesta a punto para cada equipo.",
+      "photo": "./data/imagesAir/aire2.jpg",
+      "photoAlt": "Trabajo de climatización realizado por TecnoFrío Rosario"
+    },
+    {
+      "slug": "linea-blanca",
+      "title": "Línea blanca doméstica",
+      "description": "Reparación y mantenimiento de heladeras, freezers, microondas, lavarropas y lavavajillas. Diagnóstico y atención personalizada para cada equipo.",
+      "photo": "./data/imagesAir/lavavajillas.png",
+      "photoAlt": "Servicio técnico para línea blanca doméstica",
+      "appliances": [
+        {
+          "slug": "refrigeracion",
+          "title": "Heladeras y freezers",
+          "description": "Reparación, mantenimiento y diagnóstico de heladeras y freezers. Revisamos cada equipo para encontrar la solución adecuada.",
+          "photo": "./data/imagesAir/heladera.jpg",
+          "photoAlt": "Heladera"
+        },
+        {
+          "slug": "microondas",
+          "title": "Microondas",
+          "description": "Reparación y diagnóstico de microondas. Atención personalizada para evaluar el equipo y coordinar su servicio.",
+          "photo": "./data/imagesAir/microondas-combinado.jpg",
+          "photoAlt": "Microondas y reparación de microondas"
+        },
+        {
+          "slug": "lavarropas",
+          "title": "Lavarropas",
+          "description": "Reparación y diagnóstico de lavarropas. Buscamos la solución adecuada para cada equipo y cada hogar.",
+          "photo": "./data/imagesAir/lavarropas-combinado.jpg",
+          "photoAlt": "Lavarropas y reparación de lavarropas"
+        },
+        {
+          "slug": "lavavajillas",
+          "title": "Lavavajillas",
+          "description": "Reparación y diagnóstico de lavavajillas, con atención personalizada y una solución adaptada a cada necesidad.",
+          "photo": "./data/imagesAir/lavavajillas.png",
+          "photoAlt": "Lavavajillas"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Reparación y mantenimiento de heladeras, microondas, lavarropas y lavavajillas en Rosario." />
+    <title>TecnoFrío Rosario | Línea blanca doméstica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="linea-blanca">
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="TecnoFrío Rosario, inicio"><img class="brand-logo" src="./data/imagesAir/logo.jpg" alt="" /></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="sr-only">Abrir menú</span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <div class="services-menu">
+          <button class="services-menu-toggle" type="button" aria-expanded="false" aria-controls="services-submenu">Servicios <span aria-hidden="true">⌄</span></button>
+          <div class="services-submenu" id="services-submenu" aria-label="Elegí un servicio">
+            <a href="./servicios.html">Todos los servicios</a>
+            <a href="./aire-acondicionado.html">Aire acondicionado</a>
+            <a href="./linea-blanca.html" aria-current="page">Línea blanca doméstica</a>
+          </div>
+        </div>
+        <a href="./nosotros.html">Nosotros</a><a class="nav-cta" href="./contacto.html">Contacto <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <main>
+      <section class="services section-wrap appliances-page">
+        <div class="section-heading">
+          <div><p class="eyebrow">SERVICIO TÉCNICO · ROSARIO</p><h1>Línea blanca<br />doméstica<span class="accent">.</span></h1></div>
+          <p class="section-intro">Reparación y mantenimiento de los equipos de tu hogar. Elegí el equipo para conocer el servicio.</p>
+        </div>
+        <div class="appliance-grid" id="appliance-grid" aria-live="polite">
+          <p class="loading-message">Cargando equipos…</p>
+        </div>
+      </section>
+      <section class="service-prompt section-wrap">
+        <p class="eyebrow">TECNOFRÍO ROSARIO · ROSARIO</p><h2>¿Necesitás ayuda<br />con tu equipo?</h2>
+        <a class="text-link" href="./contacto.html">Conversemos sobre tu consulta <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="../index.html" aria-label="TecnoFrío Rosario, volver al inicio"><img class="brand-logo" src="./data/imagesAir/logo.jpg" alt="" /></a>
+      <p>12 años solucionando los problemas de tus equipos.</p><a href="./contacto.html" class="back-top">Contacto ↗</a>
+    </footer>
+  </body>
+</html>
